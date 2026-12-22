@@ -6,7 +6,7 @@ O SDK permite cadastrar a palma diretamente no terminal ou por QR Code e confirm
 
 ## Versão atual
 
-📦 [**Acessar o pacote 1.3.0**](./1.3.0/)
+📦 [**Acessar o pacote 1.4.0**](./1.4.0/)
 
 📋 [**Consultar o histórico de alterações**](./CHANGELOG.md)
 
